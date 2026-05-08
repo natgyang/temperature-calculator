@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Temperature Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h2>Temperature Calculator</h2>
+    <p class="subtitle">Convert Kelvin to Celsius and Fahrenheit</p>
+    <label for="kelvin-input">Temperature in Kelvin</label>
+    <input type="number" id="kelvin-input" placeholder="e.g. 300" min="0" step="1">
+    <button onclick="convert()">Convert</button>
+    <div class="results" id="results">
+      <div class="result-card celsius">
+        <div class="result-label">Celsius</div>
+        <div class="result-value" id="celsius-out">—</div>
+        <div class="result-unit">°C</div>
+      </div>
+      <div class="result-card fahrenheit">
+        <div class="result-label">Fahrenheit</div>
+        <div class="result-value" id="fahrenheit-out">—</div>
+        <div class="result-unit">°F</div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
